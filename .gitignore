@@ -1,18 +1,22 @@
-
+# Virtual environments
 venv/
 .venv/
+
+# Python bytecode
 __pycache__/
 *.pyc
+
+# Secrets / local config (this project needs no .env — login is via QR scan)
 .env
 .env.*
+
+# Personal data — never commit
 contacts.xlsx
 *.log
+
+# Browser / WhatsApp session data
 chrome_profile/
 user_data/
+whatsapp_session/
 .wwebjs_auth/
 .wwebjs_cache/
-
-whatsapp_session/
-contacts.xlsx
-.venv/
-*.pyc
